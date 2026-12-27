@@ -1,0 +1,17 @@
+﻿Source,Algorithm,Frames,FeasibleFrames,FeasibleRate,FeasibleFR_Frames,BoundaryContactFrames,BoundaryContactRate,FeasibleFR_GT_Frames,BoundaryContactGT_Frames,BoundaryContactGT_Rate,MeanPathLength_feasible,MeanMinClearance_px,MeanMinClearance_px_GT
+Predicted,GA,15,3,0.2,3,0,0.0,2,1,0.067,44.0456,12.51,11.18
+Predicted,SSA,15,15,1.0,15,0,0.0,12,3,0.2,45.3074,17.68,39.4
+Predicted,PSO,15,5,0.333,5,0,0.0,4,1,0.067,44.6847,13.32,19.39
+Predicted,DE,15,7,0.467,7,0,0.0,4,3,0.2,46.0251,35.44,34.97
+Predicted,GWO,15,6,0.4,6,0,0.0,4,2,0.133,46.2246,10.02,14.11
+Predicted,AGWO,15,6,0.4,6,0,0.0,2,4,0.267,45.7228,15.18,9.4
+Predicted,Dijkstra,15,15,1.0,15,0,0.0,10,5,0.333,47.7375,1.0,17.43
+Predicted,A*,15,15,1.0,15,0,0.0,8,7,0.467,47.7375,1.92,18.36
+GT,GA,15,1,0.067,1,0,0.0,1,0,0.0,44.0252,9.43,9.43
+GT,SSA,15,15,1.0,15,0,0.0,15,0,0.0,44.8419,17.83,17.83
+GT,PSO,15,6,0.4,6,0,0.0,6,0,0.0,44.3444,11.75,11.75
+GT,DE,15,5,0.333,5,0,0.0,5,0,0.0,43.8445,18.3,18.3
+GT,GWO,15,6,0.4,6,0,0.0,6,0,0.0,44.4374,14.97,14.97
+GT,AGWO,15,7,0.467,7,0,0.0,7,0,0.0,44.4982,22.87,22.87
+GT,Dijkstra,15,15,1.0,15,0,0.0,15,0,0.0,47.5813,1.0,1.0
+GT,A*,15,15,1.0,15,0,0.0,15,0,0.0,47.5813,2.87,2.87

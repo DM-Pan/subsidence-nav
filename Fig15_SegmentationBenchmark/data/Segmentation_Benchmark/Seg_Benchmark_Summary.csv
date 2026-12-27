@@ -1,0 +1,5 @@
+﻿Method,Frames,MeanIoU,MeanDice,MeanPrecision,MeanRecall,MeanPredCells,MeanGTCells
+Adaptive-Full,15,0.5859,0.7304,0.7169,0.7836,110.93,96.6
+Adaptive-NoTexture,15,0.5676,0.7144,0.6864,0.7836,113.93,96.6
+Otsu-Threshold,15,0.3468,0.4737,0.5415,0.5581,183.0,96.6
+Canny-Fixed,15,0.4584,0.6002,0.4915,0.812,160.47,96.6

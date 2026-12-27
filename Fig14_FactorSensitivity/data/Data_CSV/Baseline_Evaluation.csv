@@ -1,0 +1,13 @@
+﻿Combo,Algorithm,Feasible,MinClearance,PathLength,NumTurns,TotalTurnDeg,MeanSegment,Nodes
+Combo1_a8_b4_s3_th0,Dijkstra,Yes,1.0000,44.7696,11,495.00,1.3168,35
+Combo1_a8_b4_s3_th0,A*,Yes,1.0000,44.7696,11,630.00,1.3168,35
+Combo2_a10_b5_s2_th45,Dijkstra,Yes,1.0000,47.1127,6,315.00,1.2398,39
+Combo2_a10_b5_s2_th45,A*,Yes,1.0000,47.1127,9,630.00,1.2398,39
+Combo3_a12_b6_s2_th0,Dijkstra,Yes,1.0000,47.1127,3,180.00,1.2398,39
+Combo3_a12_b6_s2_th0,A*,Yes,1.0000,47.1127,9,720.00,1.2398,39
+Combo1_n4_r8_s3_th0,Dijkstra,Yes,1.0000,44.7696,11,495.00,1.3168,35
+Combo1_n4_r8_s3_th0,A*,Yes,1.0000,44.7696,11,630.00,1.3168,35
+Combo2_n8_r10_s2_th30,Dijkstra,Yes,1.0000,49.4558,5,225.00,1.1775,43
+Combo2_n8_r10_s2_th30,A*,Yes,1.0000,49.4558,6,270.00,1.1775,43
+Combo3_n6_r12_s2_th0,Dijkstra,Yes,1.0000,51.7990,7,315.00,1.1261,47
+Combo3_n6_r12_s2_th0,A*,Yes,1.0000,51.7990,6,360.00,1.1261,47
