@@ -1,0 +1,13 @@
+﻿Combo,Algorithm,Feasible,NBadSegments,MinClearanceBoundary,PathLength,NumTurns,TotalTurnDeg,MeanSegment,NodesRaw,NodesSmoothed,RawLength
+Combo1_a8_b4_s3_th0,Dijkstra,Yes,0,0.6715,43.0084,5,162.63,6.1441,35,8,44.7696
+Combo1_a8_b4_s3_th0,A*,Yes,0,0.6715,43.0084,5,162.63,6.1441,35,8,44.7696
+Combo2_a10_b5_s2_th45,Dijkstra,Yes,0,0.5000,46.1574,3,171.25,9.2315,39,6,47.1127
+Combo2_a10_b5_s2_th45,A*,Yes,0,0.5000,45.6483,5,383.69,6.5212,39,8,47.1127
+Combo3_a12_b6_s2_th0,Dijkstra,Yes,0,0.5000,47.1127,3,180.00,9.4225,39,6,47.1127
+Combo3_a12_b6_s2_th0,A*,Yes,0,0.5000,47.1127,9,720.00,4.2830,39,12,47.1127
+Combo1_n4_r8_s3_th0,Dijkstra,Yes,0,0.6715,43.0084,5,162.63,6.1441,35,8,44.7696
+Combo1_n4_r8_s3_th0,A*,Yes,0,0.6715,43.0084,5,162.63,6.1441,35,8,44.7696
+Combo2_n8_r10_s2_th30,Dijkstra,Yes,0,0.5000,47.8048,3,114.78,9.5610,43,6,49.4558
+Combo2_n8_r10_s2_th30,A*,Yes,0,0.5000,47.4290,4,137.42,9.4858,43,6,49.4558
+Combo3_n6_r12_s2_th0,Dijkstra,Yes,0,0.5000,50.3150,3,121.61,10.0630,47,6,51.7990
+Combo3_n6_r12_s2_th0,A*,Yes,0,0.5000,50.0835,5,252.07,8.3472,47,7,51.7990

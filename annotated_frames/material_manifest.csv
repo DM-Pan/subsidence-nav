@@ -1,0 +1,16 @@
+﻿Combo,View,Defect,Image,Mask,ImgSize,MaskUniq,GT_cells_31
+sub_D1,Top-down facing north,1,images/sub_D1.jpg,masks/sub_D1.png,1280x1280,0/255,176
+sub_D2,Top-down facing north,2,images/sub_D2.jpg,masks/sub_D2.png,733x733,0/255,112
+sub_D3,Top-down facing north,3,images/sub_D3.jpg,masks/sub_D3.png,1280x1280,0/255,43
+sub_E1,Side view facing east,1,images/sub_E1.jpg,masks/sub_E1.png,1280x1280,0/255,147
+sub_E2,Side view facing east,2,images/sub_E2.jpg,masks/sub_E2.png,642x642,0/255,81
+sub_E3,Side view facing east,3,images/sub_E3.jpg,masks/sub_E3.png,523x523,0/255,52
+sub_N1,Side view facing north,1,images/sub_N1.jpg,masks/sub_N1.png,1280x1280,0/255,148
+sub_N2,Side view facing north,2,images/sub_N2.jpg,masks/sub_N2.png,432x432,0/255,119
+sub_N3,Side view facing north,3,images/sub_N3.jpg,masks/sub_N3.png,1280x1280,0/255,39
+sub_S1,Side view facing south,1,images/sub_S1.jpg,masks/sub_S1.png,1280x1280,0/255,123
+sub_S2,Side view facing south,2,images/sub_S2.jpg,masks/sub_S2.png,408x408,0/255,92
+sub_S3,Side view facing south,3,images/sub_S3.jpg,masks/sub_S3.png,1280x1280,0/255,44
+sub_W1,Side view facing west,1,images/sub_W1.jpg,masks/sub_W1.png,1280x1280,0/255,120
+sub_W2,Side view facing west,2,images/sub_W2.jpg,masks/sub_W2.png,606x606,0/255,81
+sub_W3,Side view facing west,3,images/sub_W3.jpg,masks/sub_W3.png,1280x1280,0/255,72
